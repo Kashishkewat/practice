@@ -1,0 +1,152 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+.hero
+{
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(rgba(0, 0, 0, 0.898),rgba(60, 5, 60, 0.952));
+    overflow: hidden;
+}
+.searchbox
+{
+    width: 290px;
+    height: 33px;
+    border-radius: 10px;
+    padding-left:20px ;
+    margin-top: 10px;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow:  0 4px 5px #959191;
+
+}
+
+.searchbox input
+{
+
+    color:#333;
+    border: none;
+    font-size: 18px;
+    outline: none;
+
+}
+.searchicon
+{
+    width: 30px;
+    padding-right: 12px;
+    cursor: pointer;
+}
+.searchicon:hover{
+    width: 33px;
+    
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+nav h1
+{
+    color: #fff;
+    font-size: 35px;
+    font-weight: 600;
+
+
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 15px;
+
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 300;
+    color: #fff;
+    margin: 10px 10px;
+    cursor: pointer;
+    transition: 0.5s;
+
+
+}
+nav ul li:hover a{
+    font-size: 22px;
+    font-weight: 400;
+}
+.login-btn
+{
+text-decoration: none;
+margin-right: 15px;
+color: #fff;
+font-size: 18px;
+font-weight: 200;
+}
+.btn{
+display: inline-block;
+text-decoration: none;
+color: #333;
+padding: 10px 18px;
+background:#fff;
+font-size: 14px;
+border-radius: 30px;
+border-top-right-radius: 0;
+}
+main
+{
+    
+display: grid;
+grid-template-columns:repeat(3, 1fr);
+row-gap: 20px;
+overflow: hidden;
+    
+}
+.container{
+    width: 370px;
+    height: 540px;
+    background: ghostwhite;
+    margin: 20px 20px;
+    text-align: center;
+    padding: 20px 20px;
+    border-radius: 20px;
+    box-shadow: 5px 6px 6px rgb(43, 42, 42);
+    
+    
+}
+.container img
+{
+    width:320px;
+    height: 190px;
+    margin: 2px 2px;
+    border-radius: 3px;
+    object-fit: cover;
+
+}
+.container h1{
+    font-size: 22px;
+    font-weight: 600;
+    padding-left: 45px;
+    text-align: center;
+    margin: 20px 0px;
+}
+.container p
+{
+    font-size:18px ;
+}
+.container button
+{
+    width: 100px;
+    background: linear-gradient(rgba(0, 0, 0, 0.898),rgba(60, 5, 60, 0.952));
+    color: #fff;
+    border: none;
+    padding: 8px ;
+    border-radius: 20px;
+    margin-top: 20px;
+    
+}
