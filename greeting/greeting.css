@@ -1,0 +1,128 @@
+.container
+{
+    width: 100%;
+    height: 100vh;
+    --s:84px;
+    --c1:#fdefc0;
+    --c2:#ffdf7c;
+    --c3:#feb640;
+    --_g:0 120deg, #0000 0;
+    background: conic-gradient(from 0deg at calc(500%/6) calc(100%/3), var(--c3) var(--_g)),
+    conic-gradient(from -120deg at calc(100%/6) calc(100%/3), var(--c2) var(--_g)),
+    conic-gradient(from 120deg at calc(100%/3) calc(500%/6), var(--c1) var(--_g)),
+    conic-gradient(from 120deg at calc(200%/3) calc(500%/6), var(--c1) var(--_g)),
+    conic-gradient(from -180deg at calc(100%/3) 50%, var(--c2) 60deg, var(--c1) var(--_g)),
+    conic-gradient(from 60deg at calc(200%/3) 50%, var(--c1) 60deg, var(--c3) var(--_g)),
+    conic-gradient(from -60deg at 50% calc(100%/3) , var(--c1) 120deg, var(--c2) 0 240deg, var(--c3) 0);
+    background-size: calc(var(--s)*1.732) var(--s);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.box
+{
+    
+width: 50%;
+height: 50%;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+button{
+    border: none;
+    border-radius: 20px;
+    background:linear-gradient(32deg,#b11509
+    ,#fc5e1d,#fe8b4c,#eb9911) ;
+    transition: all 1.5s ease;
+    font-family: 'ropa sans',sans-serif;
+    font-weight: bold;
+    letter-spacing: 0.05rem;
+    padding: 0;
+    
+}
+button span{
+    display: inline-block;
+    padding: 15px 15px;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 20px;
+    background-color: #ffffff10;
+    backdrop-filter: blur(20px);
+    transition: 0.4s ease-in-out;
+    transition-property:color ;
+    height: 100%;
+    width: 100%;
+    cursor: pointer;
+    box-shadow: 5px 5px 5px #feb640;
+}
+button span:hover{
+    backdrop-filter: blur(10px);
+    color: #ffffff;
+}
+.popup
+{
+    width: 350px;
+    box-shadow: 2px 2px  #ed46465f;
+    background: #eb9911;
+    border-radius: 6px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%,-50%)scale(0.001);
+    text-align: center;
+    padding: 0 30px 30px;
+    color: #fff;
+    visibility: hidden;
+    transition: transform 0.4s ,top 0.4s;
+}
+.canvas{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.open-popup
+{
+    top: 50%;
+    visibility: visible;
+    transform: translate(-50%,-50%)scale(1);
+
+}
+
+.popup img
+{
+    width: 100px;
+    margin-top: -50px;
+    border-radius: 50%;
+    box-shadow: 0 5px 5px rgb(0,0,0,0.2);
+}
+.popup h2{
+    font-size: 38px;
+    font-weight: 500;
+    margin: 30px 0px  10px;
+    text-shadow: 2px 2px 4px rgba(203, 41, 41, 0.5);
+}
+.popup p{
+    font-size: 20px;
+    margin: 10px 0;
+    text-shadow: 2px 2px 4px rgba(203, 41, 41, 0.5);
+}
+
+.popup button
+{
+    width: 100%;
+    margin-top:30px ;
+    padding: 10px 10px;
+    background: #b11509;
+    color: #fff;
+    border: 0;
+    outline: none;
+    font-size: 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    box-shadow: 5px 5px 5px #fc5e1d;
+
+}

@@ -1,0 +1,143 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins',sans-serif;
+
+}
+:root{
+ --primary-color:#fff;
+ --secondary-color: rgb(34, 28, 28);
+ --thirdary-color:#eed5d5;
+
+ 
+ 
+}
+.dark-theme
+{
+    --primary-color: rgb(34, 28, 28);
+ --secondary-color: #fff;
+ --thirdary-color:#590332;
+}
+#icon
+{
+    width: 40px;
+    cursor: pointer;
+    margin-left: 10px;
+    position: absolute;
+    right: 20%;
+
+}
+
+nav{
+    background: var(--thirdary-color);
+    width: 90%;
+    padding: 10px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+nav ul{
+    width: 80%;
+    text-align: right;
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+    position: relative;
+    right: 30%;
+}
+nav ul li a{
+    
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+nav ul li:hover a{
+    font-weight: 600;
+}
+
+.hero
+{
+height: 100vh;
+font-family: sans-serif;
+position: relative;
+background:var(--primary-color);
+overflow: hidden;
+
+}
+.info
+{   height: 105vh;
+    background:var(--primary-color);
+    width: cover;
+    text-align: center;
+}
+.info h1
+{
+    font-size: 60px;
+    margin:20px 20px ;
+    color: var(--secondary-color);
+    padding: 2px;
+    position: relative;
+    top: 230px;
+    left: -320px;
+}
+.info span{
+    color:#590332;
+}
+.info p{
+    margin: 10px 12px;
+    padding: 10px;
+    color: var(--secondary-color);
+    font-size: 15px;
+    position: relative;
+    top: 200px;
+    left: -340px;
+
+}
+.info a{
+    background: var(--thirdary-color);
+    padding: 10px 10px;
+    color: var(--secondary-color);
+    text-decoration: none;
+    display: inline-block;
+    position: relative;
+    top: 200px;
+    left: -330px;
+    border-radius: 20px;
+    border: 2px double;
+}
+.image-box .back-image
+{
+    height: 100vh;
+    width: 55%;
+    position: absolute;
+    left: 55%;
+    top: 50%;
+    bottom: 0; 
+    transition: top 2s;
+    transform: translateY(-20%);
+}
+.image-box .img-main
+{
+    height: 100vh;
+    width: 30%;
+    position: absolute;
+    left: 70%;
+    top: 20%;
+    bottom: 0; 
+    transition: bottom 2s ,left 2s;
+    transform: translateX(-50%)
+    
+}
+.image-box:hover .img-main{
+    left: 64%;
+}
+
+.image-box:hover .back-image
+{
+    top: 30%;
+}
