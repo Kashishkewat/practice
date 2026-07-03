@@ -1,0 +1,534 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  overflow-x: hidden;
+
+}
+nav{
+  width: 100%;
+  height: 60px;
+  background:linear-gradient( #000000cb,#c71175);
+  display: flex;
+  align-items: center;
+ justify-content: space-between;
+}
+.logo
+{
+  width: 90px;
+  height: 90px;
+  margin-left: 40px;
+  margin-top: 10px;
+  z-index: 1;
+  
+}
+h1{
+  color: #fff;
+  font-size: 30px;
+  font-family: 'Times New Roman', serif;
+  font-weight: 600;
+  margin-right: 520px;
+  
+}
+
+ul{
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  
+  
+  
+}
+ul li{
+  
+  margin-left: 20px;
+  margin-right: 20px;
+  padding: 5px 5px;
+}
+ul li img
+{ 
+  
+  width: 45px;
+  height: 45px;
+  box-shadow: 0 2px 2px #fff0;
+  cursor: pointer;
+}
+
+
+ul li:hover img{
+  transform: scale(1.3);
+}
+.dancingbar{
+  width: 100%;
+  height: 50px;
+  background:conic-gradient(#c711754a,#fff);
+  animation-name: slide;
+  animation-duration: 1.2s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate-reverse;
+}
+.dancingbar img{
+  width: 40px ;
+  height: 40px;
+  
+}
+.para
+{
+  font-size: 17px;
+  font-weight: 400;
+  text-align: center;
+  color: #c71175;
+  padding-top: 100px;
+}
+
+@keyframes slide{
+  0%{
+      transform: translateX(-10%);
+  }
+  100%{
+      transform: translateX(10%);
+  }
+}
+
+.container
+{
+    width: 100%;
+    height: 100vh;
+    --sz:15px;
+    --c0:#000;
+    --c1:#c71175;
+    
+
+    --ts:50% / calc(var(--sz)*8) calc(var(--sz)*16);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    --dot:var(--c1) 0 calc(var(--sz) * 0.78),
+    #fff0 calc(calc(var(--sz) * 0.78) + 1px) 100%;
+    --dot2:radial-gradient(circle at 90% 0%, var(--dot)) var(--ts),
+    radial-gradient(circle at 65% 0% , var(--dot)) var(--ts),
+    radial-gradient(circle at 40% 0%, var(--dot)) var(--ts),
+    radial-gradient(circle at 15% 0%, var(--dot)) var(--ts);
+    --cg1:conic-gradient(from -90deg at 5% 51%,var(--c0) 0 90deg,#fff0 0 100%) var(--ts);
+    --cg2:conic-gradient(from -90deg at 25% 50%,var(--c1) 0 90deg,#fff0 0 100%) var(--ts);
+    --cg3:conic-gradient(from -90deg at 30% 38.5%,var(--c0) 0 90deg,#fff0 0 100%) var(--ts);
+    --cg4:conic-gradient(from -90deg at 50% 37.5%,var(--c1) 0 90deg,#fff0 0 100%) var(--ts);
+    --cg5:conic-gradient(from -90deg at 55% 26%,var(--c0) 0 90deg,#fff0 0 100%) var(--ts);
+    --cg6:conic-gradient(from -90deg at 75% 25%,var(--c1) 0 90deg,#fff0 0 100%) var(--ts);
+    --cg7:conic-gradient(from -90deg at 80% 13.5%,var(--c0) 0 90deg,#fff0 0 100%) var(--ts);
+    --cg8:conic-gradient(from -90deg at 100% 12.5%,var(--c1)0 90deg,#fff0 0 100%) var(--ts);
+    background: var(--dot2), var(--dot2),radial-gradient(circle at 90% 100%,var(--dot)) var(--ts),
+    radial-gradient(circle at 65% 100%,var(--dot)) var(--ts),
+    radial-gradient(circle at 40% 100%,var(--dot)) var(--ts),
+    radial-gradient(circle at 15% 100%,var(--dot)) var(--ts),
+    radial-gradient(circle at 90% 12.5%,var(--dot)) var(--ts),
+    radial-gradient(circle at 65% 25%,var(--dot)) var(--ts),
+    radial-gradient(circle at 40% 37.5%,var(--dot)) var(--ts),
+    radial-gradient(circle at 15% 50%,var(--dot)) var(--ts), var(--cg1),var(--cg1),var(--cg2),var(--cg2),var(--cg3),
+    var(--cg3),var(--cg4),var(--cg4),var(--cg5),var(--cg5),
+    var(--cg6),var(--cg6),var(--cg7),var(--cg7),var(--cg8),var(--cg8),
+    linear-gradient(-45deg,#fff0 0 32.25%, #0002 50%,#000 77.5%) var(--ts), 
+    linear-gradient(-45deg, #fff0 0 32.25%, #000 60%) var(--ts),
+    repeating-linear-gradient(90deg, var(--c0) 0 5%, var(--c1) 0 25%) var(--ts);
+    display: flex;
+    
+}
+ h1.textimage
+{
+  font-size: 90px;
+  font-weight: 700;
+  color: #fff;
+  
+  cursor: pointer;
+  padding-left: 40px;
+  padding-top: 40px;
+  text-align:left;
+
+
+}
+
+.container p {
+  color: #fff;
+  font-size: 60px;
+  text-align: left;
+  padding-left: 38px;
+  padding-bottom: 20px;
+}
+/* From Uiverse.io by Codewithvinay */ 
+.card2 {
+  width: 300px;
+  height: 400px;
+  border-radius: 50px;
+  background: #0000007a;
+  box-shadow: 20px 20px 60px #c71175,
+                -20px -20px 60px #c71175;
+  margin-top: 50px;
+
+
+ }
+.card2 img {
+  width: 270px;
+  height: 360px;
+  border-radius: 50px;
+  margin-left: 10px;
+  margin-top: 20px;
+  box-shadow: 2px 5px 5px 2px #fff;
+
+ }
+ .head1{
+  width: 100%;
+  height: 50px;
+  background:radial-gradient(#c71175,#000000b4);
+  border-radius: 20px;
+ }
+ .head1 h1
+ {
+  font-size: 40px;
+  font-weight: 700;
+  color: #ffffffc4;
+  text-align: center;
+  
+  margin: 20px 10px;
+
+ }
+/* From Uiverse.io by ilkhoeri */ 
+.wrapper {
+  width: 100%;
+  height: 100vh;
+  background: conic-gradient(#c711754a,#fff0);
+  
+  position: relative;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.wrapper p{
+  font-size: 3em;
+  font-weight: 600;
+  color: #c71175;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+
+}
+
+.inner {
+  --w: 190px;
+  --h: 190px;
+  --translateZ: calc((var(--w) + var(--h)) + 0px);
+  --rotateX: -15deg;
+  --perspective: 1000px;
+  position: absolute;
+  width: var(--w);
+  height: var(--h);
+  top: 25%;
+  left: calc(50% - (var(--w) / 2) - 2.5px);
+  z-index: 2;
+  transform-style: preserve-3d;
+  transform: perspective(var(--perspective));
+  animation: rotating 20s linear infinite; /* */
+}
+@keyframes rotating {
+  from {
+    transform: perspective(var(--perspective)) rotateX(var(--rotateX))
+      rotateY(0);
+  }
+  to {
+    transform: perspective(var(--perspective)) rotateX(var(--rotateX))
+      rotateY(1turn);
+  }
+}
+
+.card {
+  position: absolute;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  inset: 0;
+  transform: rotateY(calc((360deg / var(--quantity)) * var(--index)))
+    translateZ(var(--translateZ));
+  
+}
+.card:hover{
+width: 220px;
+height: 220px;
+border: 2px solid rgba(var(--color-card));
+}
+
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Burgundy\ Lipstick\ Close-Up.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Burgundy\ Lipstick\ Close-Up.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img1 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Glistening\ Skin\ and\ Red\ Lips.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img2 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Purple\ Lipstick\ Close-Up.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img3 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Vibrant\ Face\ Close-Up\ copy.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img4 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Lipstick\ Against\ Gradient\ Background.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img5 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Close-up\ Side\ Profile\ with\ Red\ Lips.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img6 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Lip\ Gloss\ Close-Up.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img7 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Close-up\ of\ Glamorous\ Makeup\ \(1\).jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img8 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Dynamic\ Pink\ Lipstick\ with\ Pastel\ Powders.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+.img9 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background:url(./Glamorous\ Woman\ with\ Red\ Lipstick.jpeg);
+  background-size: cover;
+  background-position: center;
+}
+h2{
+  font-size: 35px;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 20px;
+  
+  background: repeating-linear-gradient(#c71175,#000000cb);
+}
+.head2
+{
+  
+  width: 100%;
+  height: 100vh;
+  --sz:15px;
+  --c0:#000;
+  --c1:#c71175;
+  
+
+  --ts:50% / calc(var(--sz)*8) calc(var(--sz)*16);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  --dot:var(--c1) 0 calc(var(--sz) * 0.78),
+  #fff0 calc(calc(var(--sz) * 0.78) + 1px) 100%;
+  --dot2:radial-gradient(circle at 90% 0%, var(--dot)) var(--ts),
+  radial-gradient(circle at 65% 0% , var(--dot)) var(--ts),
+  radial-gradient(circle at 40% 0%, var(--dot)) var(--ts),
+  radial-gradient(circle at 15% 0%, var(--dot)) var(--ts);
+  --cg1:conic-gradient(from -90deg at 5% 51%,var(--c0) 0 90deg,#fff0 0 100%) var(--ts);
+  --cg2:conic-gradient(from -90deg at 25% 50%,var(--c1) 0 90deg,#fff0 0 100%) var(--ts);
+  --cg3:conic-gradient(from -90deg at 30% 38.5%,var(--c0) 0 90deg,#fff0 0 100%) var(--ts);
+  --cg4:conic-gradient(from -90deg at 50% 37.5%,var(--c1) 0 90deg,#fff0 0 100%) var(--ts);
+  --cg5:conic-gradient(from -90deg at 55% 26%,var(--c0) 0 90deg,#fff0 0 100%) var(--ts);
+  --cg6:conic-gradient(from -90deg at 75% 25%,var(--c1) 0 90deg,#fff0 0 100%) var(--ts);
+  --cg7:conic-gradient(from -90deg at 80% 13.5%,var(--c0) 0 90deg,#fff0 0 100%) var(--ts);
+  --cg8:conic-gradient(from -90deg at 100% 12.5%,var(--c1)0 90deg,#fff0 0 100%) var(--ts);
+  background: var(--dot2), var(--dot2),radial-gradient(circle at 90% 100%,var(--dot)) var(--ts),
+  radial-gradient(circle at 65% 100%,var(--dot)) var(--ts),
+  radial-gradient(circle at 40% 100%,var(--dot)) var(--ts),
+  radial-gradient(circle at 15% 100%,var(--dot)) var(--ts),
+  radial-gradient(circle at 90% 12.5%,var(--dot)) var(--ts),
+  radial-gradient(circle at 65% 25%,var(--dot)) var(--ts),
+  radial-gradient(circle at 40% 37.5%,var(--dot)) var(--ts),
+  radial-gradient(circle at 15% 50%,var(--dot)) var(--ts), var(--cg1),var(--cg1),var(--cg2),var(--cg2),var(--cg3),
+  var(--cg3),var(--cg4),var(--cg4),var(--cg5),var(--cg5),
+  var(--cg6),var(--cg6),var(--cg7),var(--cg7),var(--cg8),var(--cg8),
+  linear-gradient(-45deg,#fff0 0 32.25%, #0002 50%,#000 77.5%) var(--ts), 
+  linear-gradient(-45deg, #fff0 0 32.25%, #000 60%) var(--ts),
+  repeating-linear-gradient(90deg, var(--c0) 0 5%, var(--c1) 0 25%) var(--ts);
+  
+
+}
+
+.head2 h1{
+  background: conic-gradient(#000000cb,#c71175);
+  width: 100%;
+  height: fit-content;
+  text-align: center;
+  padding: 5px 5px ;
+}
+.slider-container {
+  max-width: 500px;
+  position: relative;
+  margin: auto;
+  height: 500px;
+  overflow: hidden;
+
+  
+}
+
+.slide {
+  display: none;
+  width: 100%;
+  height: 110%;
+  position: absolute;
+  background: #00000092;
+  margin-top: 20px;
+  backdrop-filter: blur(30px);
+  transition: opacity 0.7s ease-in-out;
+  border-radius: 20px;
+  z-index: 1;
+}
+.slide .product-name
+{
+  font-size: 25px;
+  color: #fff;
+  text-align: left;
+  margin-left: 30px;
+}
+.slide .product-price
+{
+  font-size: 18px;
+  color: #fff;
+  text-align: left;
+  margin-left: 30px;
+}
+.slide .shop-now
+{
+  font-size: 20px;
+  color: #fff;
+  text-align: center;
+  margin-top: 10px;
+  padding: 5px 7px;
+  border:2px solid #fff;
+  border-radius: 20px;
+  background: #c71175;
+  margin-left: 20px;
+
+}
+.slide .shop-now:hover{
+  background: #fff;
+  color: #c71175;
+  border: 2px solid #c71175;
+  box-shadow: 0 3px 3px #fff;
+  
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide img {
+  width: 90%;
+  height: 55vh;
+  margin: 20px 15px 20px 20px;
+  border-radius: 15% ;
+  object-fit: contain;
+  
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-80%);
+  z-index: 2;
+  padding: 16px;
+  color:#fff;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  background-color:rgba(0, 0, 0, 0.5);
+  border: none;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background-color: #ffffff89;
+  color: #000;
+}
+
+.dots-container {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  cursor: pointer;
+  height: 12px;
+  width: 12px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 5s ease-in;
+}
+
+.dot.active, .dot:hover {
+  background-color: white;
+}
+
+
+
+ 
